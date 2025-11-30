@@ -1,5 +1,4 @@
 
-````markdown
 
 ## 1. Objectives for Task 1
 
@@ -62,15 +61,6 @@ This script:
 2. Uses `google_play_scraper.reviews()` to fetch multiple batches of reviews per app.
 3. Saves raw reviews to JSON in `data/raw/`, one file per bank.
 
-> **Important:** Make sure the package names for each app are correct in `TARGET_APPS`:
->
-> ```python
-> TARGET_APPS = {
->     "CBE": "com.cbe.mobile",        # Update to the actual package id
->     "BOA": "com.abyssinia.bank",    # Update to the actual package id
->     "Dashen": "com.dashen.bank"     # Update to the actual package id
-> }
-> ```
 
 **Run:**
 
@@ -187,8 +177,8 @@ Then you can write a small Python script (Task 2 / later) to read `data/clean/re
 ### 5.1. Clone repo & create virtual environment
 
 ```bash
-git clone <your-repo-url>.git
-cd <repo-name>
+git clone https://github.com/Nebiyou-x/Sentiment-analysis/.git
+cd Sentiment-analysis
 
 python -m venv venv
 source venv/bin/activate        
