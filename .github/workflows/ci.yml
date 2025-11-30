@@ -48,6 +48,10 @@ jobs:
           # exit-zero treats all errors as warnings. comment this line if you want strict linting
           flake8 . --count --exit-zero --max-complexity=10 --max-line-length=120 --statistics
 
+      - name: Install test dependencies
+        run: |
+          pip install pytest
+
       
       - name: Run tests
         run: |
