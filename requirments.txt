@@ -1,0 +1,15 @@
+pandas
+google_play_scraper
+transformers
+torch
+scikit-learn
+spacy
+nltk
+psycopg2-binary
+matplotlib
+pytest
+tqdm
+python-dotenv
+vaderSentiment
+wordcloud
+pytest
