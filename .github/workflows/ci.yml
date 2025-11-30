@@ -51,6 +51,7 @@ jobs:
       - name: Install test dependencies
         run: |
           pip install pytest
+          pytest -q || if [ $? -eq 5 ]; then echo "No tests found, skipping."; else exit $?; fi
 
       
       - name: Run tests
