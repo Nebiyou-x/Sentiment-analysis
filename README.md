@@ -1,15 +1,5 @@
 
 
-## 1. Objectives for Task 1
-
-**Business Objective**
-
-Provide a clean, analysis-ready dataset of Google Play reviews for the three banks, so stakeholders (product, engineering, marketing) can understand:
-
-- Overall satisfaction levels
-- Key complaints and praise
-- How app experience affects user retention
-
 **Technical Objectives**
 
 1. Scrape reviews from the Google Play Store for:
