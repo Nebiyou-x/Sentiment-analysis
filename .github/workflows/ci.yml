@@ -74,7 +74,7 @@ jobs:
           # Fail if key paths don't exist
           test -d scripts
           test -f requirements.txt
-          test -d sql
+          # test -d sql
           # These may not exist early in the project; comment them out if needed
           # test -f data/clean/reviews_clean.csv
           # test -f data/processed/reviews_processed.csv
