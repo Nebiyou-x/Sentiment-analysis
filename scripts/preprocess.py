@@ -17,20 +17,20 @@ def load_all():
     return pd.DataFrame(rows)
 
 def normalize(df):
-    # Remove rows without text or score
+    
     df = df.dropna(subset=["review", "score"])
-    # Deduplicate by review_id or text
+    
     if "review_id" in df.columns:
         df = df.drop_duplicates(subset=["review_id"])
     df = df.drop_duplicates(subset=["review"])
-    # Normalize date to YYYY-MM-DD
+    
     def to_date(s):
         try:
             return pd.to_datetime(s).strftime("%Y-%m-%d")
         except:
             return None
     df["date"] = df["at"].apply(to_date)
-    # keep relevant columns
+   
     df = df[["review_id", "bank", "review", "score", "date", "source"]]
     df = df.rename(columns={"score": "rating", "review": "review_text"})
     df = df.reset_index(drop=True)
